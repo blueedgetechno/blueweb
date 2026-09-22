@@ -40,6 +40,11 @@ export default function Header() {
               </Link>
             </span>
             <span>
+              <a className="labButton" href="https://lab.blueedge.me">
+                Lab
+              </a>
+            </span>
+            <span>
               <a
                 href="https://github.com/blueedgetechno"
                 target="_blank"
@@ -72,6 +77,9 @@ export default function Header() {
             </MenuItem>
             <MenuItem>
               <Link to="/unescape">Unescape</Link>
+            </MenuItem>
+            <MenuItem>
+              <a href="https://lab.blueedge.me">Lab</a>
             </MenuItem>
             <MenuItem>
               <a href="https://github.com/blueedgetechno">Github</a>
