@@ -11,6 +11,14 @@ import Unescape from "./components/unescape/unescape"
 import "./index.css"
 import "./assets/css/blobz.css"
 
+function LabsRedirect() {
+  React.useEffect(() => {
+    window.location.replace("https://lab.blueedge.me")
+  }, [])
+
+  return null
+}
+
 const domNode = document.getElementById("root")
 const root = createRoot(domNode)
 
@@ -21,6 +29,7 @@ root.render(
         <Header />
         <Routes>
           <Route exact path="/unescape" element={<Unescape/>} />
+          <Route path="/labs" element={<LabsRedirect />} />
           <Route path="*" element={<App/>} />
         </Routes>
         <Footer />

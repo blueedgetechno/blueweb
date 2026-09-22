@@ -49,6 +49,17 @@ a:visited {
   color: #f9f4f4;
 }
 
+.labButton {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #f9f4f4;
+  color: var(--background);
+}
+
+.labButton:visited {
+  color: var(--background);
+}
+
 .sideBar {
   display: none;
 }
